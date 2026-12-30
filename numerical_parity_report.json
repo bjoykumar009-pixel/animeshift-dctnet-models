@@ -1,0 +1,104 @@
+[
+  {
+    "model": "dctnet_anime_bg_official",
+    "pythonExecutable": "/content/dctnet_s3d/.venv311/bin/python",
+    "inputSource": "/content/dctnet_s3d/PROMPT BRO.jpeg",
+    "colorOrder": "BGR",
+    "inputMeta": {
+      "name": "input_image:0",
+      "type": "tensor(float)",
+      "shape": [
+        "unk__419",
+        "unk__420",
+        3
+      ]
+    },
+    "outputMeta": {
+      "name": "output_image:0",
+      "type": "tensor(uint8)",
+      "shape": [
+        "unk__421",
+        "unk__422",
+        3
+      ]
+    },
+    "tfShape": [
+      256,
+      256,
+      3
+    ],
+    "tfDtype": "uint8",
+    "onnxShape": [
+      256,
+      256,
+      3
+    ],
+    "onnxDtype": "uint8",
+    "tfRange": [
+      34,
+      254
+    ],
+    "onnxRange": [
+      34,
+      254
+    ],
+    "meanAbsError": 5e-06,
+    "maxAbsError": 1.0,
+    "relativeL2Error": 1.225e-05,
+    "pctPixelsDiffGt0": 0.0005,
+    "pctPixelsDiffGt1": 0.0,
+    "status": "PASS",
+    "visualComparison": "parity_dctnet_anime_bg_official.png"
+  },
+  {
+    "model": "dctnet_anime_h_official",
+    "pythonExecutable": "/content/dctnet_s3d/.venv311/bin/python",
+    "inputSource": "/content/dctnet_s3d/PROMPT BRO.jpeg",
+    "colorOrder": "BGR",
+    "inputMeta": {
+      "name": "input_image:0",
+      "type": "tensor(float)",
+      "shape": [
+        "unk__419",
+        "unk__420",
+        3
+      ]
+    },
+    "outputMeta": {
+      "name": "output_image:0",
+      "type": "tensor(uint8)",
+      "shape": [
+        "unk__421",
+        "unk__422",
+        3
+      ]
+    },
+    "tfShape": [
+      288,
+      288,
+      3
+    ],
+    "tfDtype": "uint8",
+    "onnxShape": [
+      288,
+      288,
+      3
+    ],
+    "onnxDtype": "uint8",
+    "tfRange": [
+      36,
+      254
+    ],
+    "onnxRange": [
+      36,
+      254
+    ],
+    "meanAbsError": 8e-06,
+    "maxAbsError": 1.0,
+    "relativeL2Error": 1.556e-05,
+    "pctPixelsDiffGt0": 0.0008,
+    "pctPixelsDiffGt1": 0.0,
+    "status": "PASS",
+    "visualComparison": "parity_dctnet_anime_h_official.png"
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "pb": "detector.pb",
+    "onnx": "detector_official.onnx",
+    "nodeCount": 1113,
+    "uniqueOps": 45,
+    "placeholders": [
+      "training_flag",
+      "tower_0/images"
+    ],
+    "trickyOps": [
+      "Enter",
+      "Exit",
+      "LoopCond",
+      "Merge",
+      "NonMaxSuppressionV3",
+      "Switch",
+      "TensorArrayGatherV3",
+      "TensorArrayReadV3",
+      "TensorArrayScatterV3",
+      "TensorArraySizeV3",
+      "TensorArrayV3",
+      "TensorArrayWriteV3",
+      "Where"
+    ],
+    "converted": true,
+    "elapsedSeconds": 11.03,
+    "alternativeNote": "If conversion fails due to TF1 NonMaxSuppressionV3/TensorArrayV3 dynamic loops, pair official cartoon_anime_{bg,h}.onnx with an Apache-2.0/MIT ONNX face detector (e.g. OpenCV YuNet) + 5-point landmarks \u2014 preserving DCT-Net's exact 288x288 BGR head-model contract.",
+    "onnxSizeBytes": 4354407,
+    "onnxSha256": "af9a52f463df296749621ab6116469e3e8bb70fcc815e9e61ae334a8660d9e3d"
+  },
+  {
+    "pb": "keypoints.pb",
+    "onnx": "keypoints_official.onnx",
+    "nodeCount": 1853,
+    "uniqueOps": 21,
+    "placeholders": [
+      "training_flag",
+      "tower_0/images"
+    ],
+    "trickyOps": [
+      "Merge",
+      "Switch"
+    ],
+    "converted": true,
+    "elapsedSeconds": 14.99,
+    "alternativeNote": "If Switch/Merge BN branches fail, retry ONLY after standard constant-folding training_flag=False (never delete inference ops), or pair with a permissive ONNX 5-point landmark detector.",
+    "onnxSizeBytes": 3897351,
+    "onnxSha256": "2f4cca13938b5906efd8f1d5e7597e6d0dd26e5135af83d0cea36edfb73b6935"
+  }
+]

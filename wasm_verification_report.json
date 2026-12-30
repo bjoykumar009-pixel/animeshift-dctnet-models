@@ -1,0 +1,54 @@
+[
+  {
+    "file": "dctnet_anime_bg_official.onnx",
+    "passed": true,
+    "inputName": "input_image:0",
+    "outputName": "output_image:0",
+    "inputSource": "/content/dctnet_s3d/PROMPT BRO.jpeg",
+    "inputDims": [
+      256,
+      256,
+      3
+    ],
+    "outputType": "uint8",
+    "outputDims": [
+      256,
+      256,
+      3
+    ],
+    "outputRange": [
+      27,
+      254
+    ],
+    "loadMs": 593,
+    "inferenceMs": 1663,
+    "peakRssMb": 253.4,
+    "savedPng": "wasm_dctnet_anime_bg_official.png"
+  },
+  {
+    "file": "dctnet_anime_h_official.onnx",
+    "passed": true,
+    "inputName": "input_image:0",
+    "outputName": "output_image:0",
+    "inputSource": "/content/dctnet_s3d/PROMPT BRO.jpeg",
+    "inputDims": [
+      288,
+      288,
+      3
+    ],
+    "outputType": "uint8",
+    "outputDims": [
+      288,
+      288,
+      3
+    ],
+    "outputRange": [
+      31,
+      254
+    ],
+    "loadMs": 132,
+    "inferenceMs": 3970,
+    "peakRssMb": 419.4,
+    "savedPng": "wasm_dctnet_anime_h_official.png"
+  }
+]

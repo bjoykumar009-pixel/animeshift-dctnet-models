@@ -1,0 +1,22 @@
+[
+  {
+    "file": "dctnet_anime_bg_official.onnx",
+    "sizeBytes": 5887424,
+    "sha256": "5ec94be622dace14799b69dae2750fd4840821ea5add5ca91a8c83530ad19adb"
+  },
+  {
+    "file": "dctnet_anime_h_official.onnx",
+    "sizeBytes": 5887361,
+    "sha256": "1c26c5ddb39d1c53146716cc0548886545687ce7f13f77e9b69a26206b3f9085"
+  },
+  {
+    "file": "detector_official.onnx",
+    "sizeBytes": 4354407,
+    "sha256": "af9a52f463df296749621ab6116469e3e8bb70fcc815e9e61ae334a8660d9e3d"
+  },
+  {
+    "file": "keypoints_official.onnx",
+    "sizeBytes": 3897351,
+    "sha256": "2f4cca13938b5906efd8f1d5e7597e6d0dd26e5135af83d0cea36edfb73b6935"
+  }
+]
